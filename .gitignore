@@ -13,3 +13,5 @@ Thumbs.db
 
 .venv/
 .pytest_cache/
+# Local-only creative references (see taste.example/README.md)
+taste/
